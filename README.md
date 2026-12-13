@@ -1,104 +1,100 @@
+
 # AI-Powered Pharmaceutical Complaint Management System
 
-\<p align="center">
-&#x20; \<strong>Intelligent Complaint Intake · AI-Powered Risk Assessment · Quality Management\</strong>
-\</p>
+**Intelligent Complaint Intake | AI-Powered Risk Assessment | Quality Management**
 
-\<p align="center">
-&#x20; An AI-driven complaint management platform designed for pharmaceutical manufacturing (API & FDF), automating complaint analysis, information extraction, risk assessment, and quality management workflows.
-\</p>
+A full-stack AI-powered complaint management platform designed for pharmaceutical API and Finished Dosage Form (FDF) manufacturing environments. The system combines intelligent complaint processing, AI-assisted triage, and structured data management to streamline pharmaceutical complaint workflows.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white](https://img.shields.io/badge/Redux-764ABC?style=flat\&logo=redux\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat\&logo=langgraph\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat\&logo=langchain\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)" />
-\</p>
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+</p>
 
 ---
 
 ## Overview
 
-**AI-Powered Pharmaceutical Complaint Management System** is a full-stack application designed to simplify and improve customer complaint management in pharmaceutical manufacturing environments.
+The **AI-Powered Pharmaceutical Complaint Management System** is designed to simplify customer complaint intake, processing, and initial assessment in pharmaceutical manufacturing environments.
 
-Traditional complaint management involves manually reviewing customer emails, documents, and complaint descriptions, extracting relevant information, evaluating potential risks, and maintaining quality records.
+Traditional complaint management involves manually reviewing customer complaints, extracting relevant information, evaluating potential quality concerns, and maintaining structured records.
 
-This platform introduces an AI-powered workflow that helps automate these activities using Large Language Models (LLMs) and agent-based orchestration.
+This project integrates Artificial Intelligence and agent-based workflows to help automate these activities.
 
-The system combines a modern React frontend, a FastAPI backend, LangGraph-based AI workflows, and PostgreSQL database persistence to provide an intelligent complaint management experience.
+Built using React, Redux, FastAPI, LangGraph, LangChain, and PostgreSQL, the application provides a modern architecture for intelligent complaint management.
 
 ## Key Features
 
 ### AI-Powered Complaint Processing
+- Analyze customer complaint information using AI.
+- Extract relevant details from complaint descriptions.
+- Transform unstructured complaint information into structured data.
+- Reduce repetitive manual processing.
 
-- Automatically analyze customer complaint descriptions.
-- Extract relevant information from unstructured complaint data.
-- Convert complaint information into structured records.
-- Reduce repetitive manual data-entry work.
-
-### Intelligent Risk Assessment
-
-- AI-assisted complaint risk evaluation.
-- Identify potential quality and product-related concerns.
+### Intelligent Complaint Assessment
+- AI-assisted complaint evaluation.
+- Identify potential product and quality-related concerns.
 - Generate structured assessment insights.
-- Support quality assurance teams during complaint review.
+- Support quality assurance review workflows.
 
 ### LangGraph Agent Workflow
-
-- Orchestrate AI processing through structured agent workflows.
-- Separate processing tasks into manageable stages.
-- Maintain a more organized and extensible AI architecture.
-- Integrate language model capabilities into complaint processing.
+- AI agent orchestration using LangGraph.
+- Structured processing workflows.
+- Integration with LangChain.
+- Extensible AI processing architecture.
 
 ### Complaint Management
-
-- Maintain structured pharmaceutical complaint records.
-- Store complaint information in PostgreSQL.
-- Support complaint review and management workflows.
-- Maintain persistent application data.
+- Maintain structured complaint records.
+- PostgreSQL database integration.
+- Persistent application data.
+- Organized complaint management workflow.
 
 ### Modern Frontend
-
 - React-based user interface.
-- Redux for centralized application state management.
-- Interactive complaint management experience.
-- Integration with FastAPI backend services.
+- Redux state management.
+- Interactive application dashboard.
+- REST API integration with FastAPI.
 
 ## Technology Stack
 
-| Layer              | Technologies    |
-| ------------------ | --------------- |
-| Backend            | Python, FastAPI |
-| Frontend           | React.js        |
-| State Management   | Redux           |
-| AI Agent Framework | LangGraph       |
-| LLM Integration    | LangChain       |
-| Database           | PostgreSQL      |
-| API Communication  | REST APIs       |
+| Category | Technology |
+|---|---|
+| Programming Language | Python |
+| Backend Framework | FastAPI |
+| Frontend Library | React.js |
+| State Management | Redux |
+| AI Agent Framework | LangGraph |
+| LLM Integration | LangChain |
+| LLM Provider | Groq |
+| Database | PostgreSQL |
+| API Architecture | REST API |
 
 ## System Architecture
 
-The application follows a full-stack architecture in which the frontend communicates with the backend through REST APIs.
+The application follows a full-stack architecture where the frontend communicates with the backend through REST APIs.
 
 ```text
              ┌──────────────────────────┐
-             │       React Frontend     │
+             │      React Frontend      │
              │                          │
-             │  Complaint Management UI │
-             │  Redux State Management  │
+             │   User Interface         │
+             │   Redux State Management │
              └────────────┬─────────────┘
                           │
                           │ REST API
                           ▼
              ┌──────────────────────────┐
-             │       FastAPI Backend    │
+             │      FastAPI Backend     │
              │                          │
-             │  API Endpoints           │
-             │  Business Logic          │
-             │  Request Validation      │
+             │   API Endpoints          │
+             │   Business Logic         │
+             │   Request Validation     │
              └────────────┬─────────────┘
                           │
                  ┌────────┴────────┐
@@ -109,21 +105,19 @@ The application follows a full-stack architecture in which the frontend communic
        │                  │  │                  │
        │  AI Workflows    │  │  Complaint Data  │
        │  LangChain       │  │  Persistent Data │
-       │  LLM Processing  │  │                  │
+       │  Groq LLM        │  │                  │
        └──────────────────┘  └──────────────────┘
 ```
 
 ## How It Works
 
-The application follows a structured complaint processing workflow:
-
-1. **Complaint Submission:** The user provides customer complaint information through the React interface.
-2. **API Processing:** FastAPI receives and validates the incoming request.
+1. **Complaint Submission:** Users submit complaint information through the React interface.
+2. **API Processing:** FastAPI receives and validates incoming requests.
 3. **AI Orchestration:** LangGraph coordinates the AI processing workflow.
-4. **Information Extraction:** The AI processes complaint information and identifies relevant structured details.
-5. **Risk Evaluation:** The AI assists in evaluating complaint-related risks.
+4. **Information Extraction:** The AI processes complaint information and identifies relevant details.
+5. **Complaint Assessment:** AI assists in evaluating complaint-related quality concerns.
 6. **Result Generation:** Processed information is returned to the frontend.
-7. **Data Persistence:** Complaint records are stored in PostgreSQL.
+7. **Data Persistence:** Application data is stored in PostgreSQL.
 
 ## Project Structure
 
@@ -147,12 +141,13 @@ Follow these instructions to set up the project locally.
 
 ### Prerequisites
 
-Make sure you have the following installed:
+Make sure you have installed:
 
 - Python 3.10+
 - Node.js and npm
 - PostgreSQL
 - Git
+- Groq API key (if required by the configured AI workflow)
 
 ### 1. Clone the Repository
 
@@ -194,23 +189,23 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-Install the dependencies:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Configure your environment variables using the project's environment example file, if provided.
+Configure the required environment variables using the project's environment configuration.
 
-Start the FastAPI application using its configured entry point:
+Start the FastAPI application using the actual application entry point:
 
 ```bash
-uvicorn app.main:app --reload
+uvicorn <module_path>:app --reload
 ```
 
-The command above assumes the application entry point is `app/main.py`. Adjust it if your backend uses a different entry point.
+Replace `<module_path>` with the Python module containing your FastAPI application.
 
-Once running, access the interactive API documentation at:
+Access API documentation:
 
 ```text
 http://127.0.0.1:8000/docs
@@ -230,21 +225,19 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
+Start the frontend using the development command configured in `package.json`:
 
 ```bash
 npm run dev
 ```
 
-Open the local frontend URL displayed in your terminal.
-
-> **Note:** Configure the frontend API base URL to point to your running FastAPI backend.
+Open the local URL displayed in your terminal.
 
 ## Environment Configuration
 
-Keep sensitive credentials in environment variables rather than hardcoding them into the source code.
+Store sensitive credentials in environment variables.
 
-Typical configuration values may include:
+Example configuration:
 
 ```env
 DATABASE_URL=postgresql://username:password@localhost:5432/database_name
@@ -252,38 +245,50 @@ DATABASE_URL=postgresql://username:password@localhost:5432/database_name
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Use the actual variable names expected by your backend configuration. Never commit real API keys, database passwords, or other secrets to GitHub.
+**Important:**
+- Use the exact environment variable names expected by your application.
+- Never expose API keys or database credentials.
+- Never commit real `.env` files to GitHub.
+- Use appropriate database permissions.
 
 ## AI Architecture
 
-The project uses LangGraph and LangChain to integrate AI capabilities into the complaint management workflow.
+The project integrates LangGraph and LangChain to build AI-powered complaint processing workflows.
 
-**LangGraph** provides structured orchestration of AI tasks, while **LangChain** supports language model integration and related AI components.
+**LangGraph**
+- Orchestrates AI processing workflows.
+- Organizes tasks into structured execution stages.
+- Supports extensible agent-based architecture.
 
-This separation makes it easier to organize processing stages, maintain application logic, and extend the AI workflow as the project evolves.
+**LangChain**
+- Provides language model integration.
+- Supports AI application development.
+- Helps connect LLM capabilities with application logic.
+
+**Groq**
+- Provides access to language models through its API.
+- Supports AI-powered complaint processing.
 
 ## Future Enhancements
 
-Potential improvements for future versions include:
-
-- Advanced complaint analytics and dashboards.
-- Improved duplicate complaint detection.
-- Automated root cause analysis (RCA).
+- Advanced complaint analytics and reporting dashboards.
+- Duplicate complaint detection.
+- Automated root cause analysis (RCA) assistance.
 - Corrective and Preventive Action (CAPA) recommendations.
-- Document intelligence and advanced OCR integration.
+- Advanced document processing and OCR.
 - Role-based access control.
 - Comprehensive audit trails.
-- Notification and escalation workflows.
+- Automated notifications and escalation workflows.
 - Docker-based deployment.
-- Automated testing and CI/CD integration.
+- CI/CD integration and automated testing.
 
 ## Important Disclaimer
 
 This project is intended as an AI-assisted complaint management application.
 
-AI-generated extraction, summaries, and risk assessments should be reviewed and validated by qualified pharmaceutical quality professionals before being used for operational or regulatory decisions.
+AI-generated information, summaries, and assessments should always be reviewed by qualified pharmaceutical quality professionals before being used for operational or regulatory decisions.
 
-This software should not be considered a validated GMP-compliant or regulatory-approved Quality Management System without the necessary validation, security controls, auditability, and compliance assessments.
+This project should not be considered a validated GMP-compliant or regulatory-approved Quality Management System without appropriate validation, security controls, auditability, and compliance assessments.
 
 ## Author
 
@@ -292,10 +297,15 @@ This software should not be considered a validated GMP-compliant or regulatory-a
 Full-Stack Developer | Python | FastAPI | React | AI/ML
 
 - GitHub: [@Rishav45-developer](https://github.com/Rishav45-developer)
-- Project Repository: [AI Complaint Management – Pharma](https://github.com/Rishav45-developer/ai-complaint-management-pharma)
+- Repository: [AI Complaint Management – Pharma](https://github.com/Rishav45-developer/ai-complaint-management-pharma)
 
 ---
 
-\<p align="center">   \<strong>Built with Python, React, FastAPI and AI.\</strong> \</p>
+<p align="center">
+  <strong>Built with Python, FastAPI, React, and AI.</strong>
+</p>
 
-\<p align="center">   If you find this project interesting, consider giving it a ⭐ on GitHub! \</p>
+<p align="center">
+  If you find this project useful, consider giving it a ⭐ on GitHub!
+</p>
+
